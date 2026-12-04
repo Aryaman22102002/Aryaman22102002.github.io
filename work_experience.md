@@ -27,6 +27,24 @@ permalink: /work_experience/
 <div id ="bordering">
 <br>
 <center>
+<b style="font-size:30px"> Robotics Research Assistant (Part-Time) at the Institute for Experiential Robotics, Northeastern University, Boston, MA </b>
+</center>
+<br>
+<center>
+<b style="font-size:20px"> Focus: Robotic Perception and Navigation </b><br>
+<b style="font-size:20px"> Supervisor: Prof. Hanumant Singh </b><br>
+<b style="font-size:20px"> Duration: September 2026 - Present </b>
+</center>
+<br>
+</div>
+
+<br>
+<br>
+
+<center>
+<div id ="bordering">
+<br>
+<center>
 <img title="siliconsynapselab" alt="Alt text" src="/images/siliconsynapse.png" style="height:347px; width:638px;">
 </center>
 <br>
@@ -43,12 +61,16 @@ permalink: /work_experience/
 <ul id="left">
     <li> Proposed a hierarchical motion planning and control framework for agile trajectory tracking on M4, a morphing aerial robot (6 kg) capable of transitioning between ground and aerial configurations, developing an NMPC trajectory optimizer and whole-body controller via inverse-dynamics-based modeling of multi-joint kinematics, accelerated with ACADOS and ALTRO for real-world hardware deployment. </li>
     <li> Demonstrated high-speed sharp turns of up to 120° in MATLAB and Simscape, showing that actively reconfiguring the robot's appendages via posture manipulation and thrust vectoring reduces peak tracking error by over 60% versus fixed-geometry drone baselines at entry speeds up to 10.5 m/s. </li>
-    <li> Benchmarked and performance-optimized a QP solver-based real-time control loop with solve times below 0.6 ms, validating stable hover under randomly changing joint configurations. </li>
+    <li> Benchmarked and performance-optimized a QP-based real-time control loop with a posture-dependent control-effectiveness map running at 500 Hz, achieving solve times below 0.6 ms against a 2 ms budget, validating stable hover under randomly changing joint configurations. </li>
     <li> Performed hardware-in-the-loop integration and motor servo control on a VOXL2 + ESC embedded system via frequency-domain system identification, estimating system parameters (gain K, time constant τ, delay L) using Nonlinear Least Squares and Bode analysis, and built a thrust-to-PWM pipeline modeling nonlinearity, motor lag, and delay. </li>
 </ul>
 <br>
 <center>
 <a href="https://www.researchgate.net/publication/404704424_Agile_Flight_of_a_Morphing_Robot_using_Posture_Manipulation_and_Thrust_Vectoring" target="_blank"> Link to My Thesis </a>
+</center>
+<br>
+<center>
+<b> Related publication:</b> A. Salagame*, A. Shardul*, S. Pandya*, E. Sihite, A. Ramezani, A. D. Ames, M. Gharib, "Agile Aerial Robotics Through Unification of Dynamic Posture Manipulation and Thrust Vectoring," <i>Robotics and Autonomous Systems</i>, under review, 2026. (*equal contribution)
 </center>
 </div>
 

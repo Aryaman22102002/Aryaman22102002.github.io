@@ -74,20 +74,25 @@ button:before{
 
 
 <center>
+<b style="font-size:34px"> Graduate Projects </b>
+<br>
+<br>
 
 <div id="bordering">
 <center>
-<img title="Whole-Body Control Extension for Convex MPC Quadruped Locomotion" alt="Alt text" src="/images/wbc.png">
+<img title="Whole-Body Control and RL for Quadruped Locomotion" alt="Alt text" src="/images/wbc.png">
 </center>
 
 <center>
-<b style="font-size:30px"> Whole-Body Control Extension for Convex MPC Quadruped Locomotion</b> 
+<b style="font-size:30px"> Whole-Body Control and RL for Quadruped Locomotion</b> 
 </center>
+<center><i style="font-size:18px"> Independent Research Project </i></center>
 <br>
 <ul id="left">
-    <li> Extended a convex MPC locomotion stack for the Unitree Go2 quadruped in MuJoCo with a custom whole-body contact-force controller. </li>
-    <li> Formulated a real-time QP over joint torques and contact forces using OSQP and Pinocchio, enforcing rigid-body dynamics, friction pyramid constraints, and torque limits, cutting friction-cone violations from 92.5% to 0% on low-friction surfaces while solving in 1.3 ms against a 5 ms real-time budget. </li>
-    <li> Extended the controller with an event-triggered residual PPO correction, trained via imitation learning from the MPC controller's own reference trajectories, activating only on detected disturbance to cut peak roll by 22-25% under lateral pushes with under 1.5% compute overhead and zero regression to nominal walking. </li>
+    <li> Extended a hierarchical MPC locomotion stack for the Unitree Go2 quadruped in MuJoCo, formulating a real-time QP over joint torques and contact forces (OSQP, Pinocchio) to enforce rigid-body dynamics, friction and torque constraints, cutting friction-cone violations from 92.5% to 0% on low-friction surfaces while solving in 1.3 ms against a 5 ms budget. </li>
+    <li> Trained a locomotion policy with behavior-cloning pretraining on MPC-generated reference trajectories, achieving 100% survival and a phase-locked trot across 30 evaluation rollouts. </li>
+    <li> Developed an event-triggered residual PPO controller layered over the model-based whole-body controller for disturbance recovery, reducing peak roll by 22-25% under lateral pushes with under 1.5% compute overhead and zero regression in nominal walking. </li>
+    <li> Extended the recovery controller to a three-state supervisor for repeated disturbances, diagnosing and compensating for a nonlinear lateral-velocity-to-yaw coupling in the MPC stack, maintaining 100% survival under closely spaced pushes and reducing peak roll by up to 34%. </li>
 </ul>
 <br>
 <div id="frozen-btn">
@@ -113,6 +118,7 @@ button:before{
 <center>
 <b style="font-size:30px"> POMDP Navigation in MiniGrid</b> 
 </center>
+<center><i style="font-size:18px"> Course Project, Reinforcement Learning (CS 5180) </i></center>
 <br>
 <ul id="left">
     <li> Compared POMCP (online POMDP planning) against recurrent PPO and A2C with LSTM across 5 MiniGrid environments of increasing complexity. </li>
@@ -138,15 +144,16 @@ button:before{
 
 <div id="bordering">
 <center>
-<img title="Camera Lidar Temporal Calibration" alt="Alt text" src="/images/Camera_Lidar_Temporal_Calibration.png">
+<img title="Camera-LiDAR Temporal Calibration" alt="Alt text" src="/images/Camera_Lidar_Temporal_Calibration.png">
 </center>
 
 <center>
-<b style="font-size:30px"> Camera Lidar Temporal Calibration</b> 
+<b style="font-size:30px"> Camera-LiDAR Temporal Calibration</b> 
 </center>
+<center><i style="font-size:18px"> Course Project, Autonomous Field Robotics (EECE 7150) </i></center>
 <br>
 <ul id="left">
-    <li> Built an offline temporal calibration pipeline for camera-LiDAR time synchronization on the Hunter robot, as part of my EECE7150 Autonomous Field Robotics course project at Northeastern University. </li>
+    <li> Built an offline temporal calibration pipeline for camera-LiDAR time synchronization on the Hunter robot. </li>
     <li> Constructed a cross-modal alignment metric using projected LiDAR points scored against Canny edge distance transforms, then estimated the inter-sensor time offset via Powell optimization and dense grid search, recovering a consistent ~73 ms offset. </li>
     <li> Extended to joint 7-DOF optimization over temporal offset and extrinsic parameters using IMU pre-integration for motion compensation, and validated alignment using LiDAR-to-image projection overlays. </li>
 </ul>
@@ -176,9 +183,10 @@ button:before{
 <center>
 <b style="font-size:30px"> 3D Reconstruction Using Structure-from-Motion</b> 
 </center>
+<center><i style="font-size:18px"> Course Project, Autonomous Field Robotics (EECE 7150) </i></center>
 <br>
 <ul id="left">
-    <li> Built a complete incremental Structure-from-Motion pipeline from scratch to recover sparse 3D structure and camera poses from 24 images of a Buddha statue, as part of my EECE7150 Autonomous Field Robotics course project at Northeastern University. </li>
+    <li> Built a complete incremental Structure-from-Motion pipeline from scratch to recover sparse 3D structure and camera poses from 24 images of a Buddha statue. </li>
     <li> Implemented SIFT feature extraction, RANSAC-based Essential matrix estimation, and cheirality-based pose recovery, then triangulated points and extended the map incrementally via PnP. </li>
     <li> Applied global bundle adjustment using GTSAM with Huber robust loss, reducing mean reprojection error from 1.28 px to 0.55 px, a 57% improvement. </li>
 </ul>
@@ -201,17 +209,18 @@ button:before{
 
 <div id="bordering">
 <center>
-<img title="bbs_scan_matching_cpu" alt="Alt text" src="/images/3d_bbs.png">
+<img title="Branch-and-Bound for 3D Global Localization" alt="Alt text" src="/images/3d_bbs.png">
 </center>
 
 <center>
-<b style="font-size:30px"> BBS Scan Matching Cpu</b> 
+<b style="font-size:30px"> Branch-and-Bound for 3D Global Localization</b> 
 </center>
+<center><i style="font-size:18px"> Course Project, Mobile Robotics (EECE 5550) </i></center>
 <br>
 <ul id="left">
-    <li> Reimplemented a simplified, CPU-only version of 3D-BBS (Branch-and-Bound Scan Matching, ICRA 2024) for training-free global LiDAR localization, as part of my EECE5550 Mobile Robotics course project at Northeastern University. </li>
-    <li> Built a voxel map using a spatial hash table, defined a 4D search space (x, y, z, yaw), and implemented hierarchical Branch-and-Bound search with a max-priority queue for candidate pruning. </li>
-    <li> Evaluated on KITTI Sequence 00, achieving under 5 m ATE and under 1-degree AOE across perturbed and fake initializations. </li>
+    <li> Reimplemented the 3D Branch-and-Bound Search algorithm (3D-BBS, ICRA 2024) as a CPU-only solver in C++ with Eigen for training-free global LiDAR localization, searching a 4-DOF pose space (x, y, z, yaw) over a spatial-hash voxel map without an initial guess. </li>
+    <li> Designed a best-first hierarchical Branch-and-Bound search, branching each node into 16 children and expanding by upper-bound score with a max-priority queue, pruning any branch whose bound fell below the incumbent to return the optimal pose within the discretized search space. </li>
+    <li> Evaluated on KITTI Sequence 00 under perturbed and fake initializations, achieving under 1° orientation error; characterized a failure mode under yaw offsets of 15° or more, where coarse yaw discretization led to ~30° errors, motivating an IMU-based yaw prior. </li>
 </ul>
 <br>
 <div id="frozen-btn">
@@ -236,9 +245,10 @@ button:before{
 <center>
 <b style="font-size:30px"> Cruise Control System</b> 
 </center>
+<center><i style="font-size:18px"> Course Project, Control Systems Engineering (ME 5659) </i></center>
 <br>
 <ul id="left">
-    <li> Designed and simulated a longitudinal cruise control system for a Toyota Camry XLE using MATLAB and Simulink, as part of our ME5659 Control Systems course project at Northeastern University. </li>
+    <li> Designed and simulated a longitudinal cruise control system for a Toyota Camry XLE using MATLAB and Simulink. </li>
     <li> Modeled vehicle dynamics including aerodynamic drag, rolling resistance, and drivetrain forces from real-world specifications. </li>
     <li> Designed and compared PID, LQR, and lead-lag controllers, achieving 1.59% overshoot with PID while identifying LQR's steady-state error and lead-lag's degraded performance under nonlinear dynamics, motivating optimization-based control (NMPC) as the natural next step for handling plant nonlinearities at higher speeds. </li>
 </ul>
@@ -258,12 +268,13 @@ button:before{
 
 <div id="bordering">
 <center>
-<img title="Sensor Fusion Of GPS And IMU Data For Automotive Dead Reckoning" alt="Alt text" src="/images/NUANCE.jpg">
+<img title="Sensor Fusion of GPS and IMU Data" alt="Alt text" src="/images/NUANCE.jpg">
 </center>
 
 <center>
-<b style="font-size:30px"> Sensor Fusion Of GPS And IMU Data For Automotive Dead Reckoning</b> 
+<b style="font-size:30px"> Sensor Fusion of GPS and IMU Data</b> 
 </center>
+<center><i style="font-size:18px"> Course Project, Robotics Sensing and Navigation (EECE 5554) </i></center>
 <br>
 <ul id="left">
     <li> Collected GPS and IMU data using the NUANCE autonomous car provided by Northeastern University to perform automotive dead reckoning. </li>
@@ -290,8 +301,9 @@ button:before{
 </center>
 
 <center>
-<b style="font-size:30px"> FAST-LIO Loop Closure Test On NUANCE</b> 
+<b style="font-size:30px"> FAST-LIO Loop Closure on the NUANCE Autonomous Car</b> 
 </center>
+<center><i style="font-size:18px"> Course Project, Robotics Sensing and Navigation (EECE 5554) </i></center>
 <br>
 <ul id="left">
     <li> Collected a real-world urban LiDAR-inertial dataset aboard the NUANCE autonomous car, driving a loop through the streets of Boston near Northeastern's EXP Building. </li>
@@ -321,6 +333,7 @@ button:before{
 <center>
 <b style="font-size:30px"> Pick and Place Using PincherX100 Robot Manipulator</b> 
 </center>
+<center><i style="font-size:18px"> Course Project, Robot Mechanics and Control (ME 5250) </i></center>
 <br>
 <ul id="left">
     <li> Programmed a PincherX100 4-DOF robot arm in MATLAB to autonomously pick and place a cylindrical payload using analytical kinematics. </li>
@@ -343,14 +356,19 @@ button:before{
 
 
 
+<b style="font-size:34px"> Undergraduate Projects and Competitions </b>
+<br>
+<br>
+
 <div id="bordering">
 <center>
 <img title="Dairy Bike" alt="Alt text" src="/images/db.png">
 </center>
 
 <center>
-<b style="font-size:30px"> Eyantra Robotics Competition, Theme: Dairy Bike</b> 
+<b style="font-size:30px"> e-Yantra Robotics Competition, Theme: Dairy Bike</b> 
 </center>
+<center><i style="font-size:18px"> 3rd place out of 242 teams, e-Yantra Robotics Competition 2021-22 (IIT Bombay) </i></center>
 <br>
 <ul id="left">
     <li> Designed and simulated a two-wheeled dairy delivery robot in CoppeliaSim (CAD in Fusion 360), equipped with a custom 4-DOF arm, navigating an arena with slopes, speed breakers, sharp turns, and curved paths. </li>
@@ -414,6 +432,7 @@ button:before{
 <center>
 <b style="font-size:30px"> OptiDepth </b> 
 </center>
+<center><i style="font-size:18px"> B.Tech Final-Year Project, VJTI </i></center>
 <br>
 <ul id="left">
     <li> Investigated post-training quantization strategies to deploy monocular depth estimation models (MirrorNet, GDNet) on the OAK-D embedded hardware platform. </li>
@@ -431,6 +450,10 @@ button:before{
 <br>
 </div>
 
+<br>
+<br>
+
+<b style="font-size:34px"> Earlier Projects </b>
 <br>
 <br>
 
