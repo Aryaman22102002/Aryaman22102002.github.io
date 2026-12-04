@@ -74,10 +74,27 @@ button:before{
 
 
 <center>
+<div id="bordering">
+<div id="left">
+<b style="font-size:24px"> Jump to a project by topic </b>
+<ul>
+  <li><b>Optimal and Model-Based Control:</b> <a href="#go2">Whole-Body Control and RL for Quadruped Locomotion</a>, <a href="#cruise">Cruise Control System</a>, <a href="#dairybike">e-Yantra Dairy Bike (LQR, 3rd of 242 teams)</a>, <a href="#walle">Wall-e Simulation in ROS 2</a></li>
+  <li><b>Reinforcement Learning and Decision-Making:</b> <a href="#go2">Residual PPO for Push Recovery</a>, <a href="#pomdp">POMDP Navigation in MiniGrid</a></li>
+  <li><b>Localization, Mapping and State Estimation:</b> <a href="#bbs">Branch-and-Bound for 3D Global Localization</a>, <a href="#fastlio">FAST-LIO Loop Closure</a>, <a href="#gpsimu">Sensor Fusion of GPS and IMU Data</a></li>
+  <li><b>Perception and Calibration:</b> <a href="#camlidar">Camera-LiDAR Temporal Calibration</a>, <a href="#sfm">3D Reconstruction Using Structure-from-Motion</a>, <a href="#optidepth">OptiDepth</a></li>
+  <li><b>Manipulation:</b> <a href="#pincherx">Pick and Place Using PincherX100</a>, <a href="#dairybike">Dairy Bike 4-DOF Arm</a></li>
+  <li><b>Earlier Projects:</b> <a href="#obstacle">Obstacle Avoidance</a>, <a href="#rrt">RRT</a>, <a href="#racer">Street-Racer-2D</a>, <a href="#wallesim">Wall-E-Sim</a>, <a href="#pcb">PCB Design LSA</a></li>
+</ul>
+</div>
+</div>
+<br>
+<br>
+
 <b style="font-size:34px"> Graduate Projects </b>
 <br>
 <br>
 
+<a id="go2"></a>
 <div id="bordering">
 <center>
 <img title="Whole-Body Control and RL for Quadruped Locomotion" alt="Alt text" src="/images/wbc.png">
@@ -110,6 +127,7 @@ button:before{
 
 <center>
 
+<a id="pomdp"></a>
 <div id="bordering">
 <center>
 <img title="POMDP Navigation in MiniGrid" alt="Alt text" src="/images/pomdp.jpg">
@@ -142,6 +160,7 @@ button:before{
 
 <center>
 
+<a id="camlidar"></a>
 <div id="bordering">
 <center>
 <img title="Camera-LiDAR Temporal Calibration" alt="Alt text" src="/images/Camera_Lidar_Temporal_Calibration.png">
@@ -175,6 +194,7 @@ button:before{
 
 <center>
 
+<a id="sfm"></a>
 <div id="bordering">
 <center>
 <img title="3D Reconstruction Using Structure-from-Motion" alt="Alt text" src="/images/3D_Reconstruction_Using_Sfm.png">
@@ -207,6 +227,7 @@ button:before{
 
 <center>
 
+<a id="bbs"></a>
 <div id="bordering">
 <center>
 <img title="Branch-and-Bound for 3D Global Localization" alt="Alt text" src="/images/3d_bbs.png">
@@ -237,6 +258,7 @@ button:before{
 <br>
 
 
+<a id="cruise"></a>
 <div id="bordering">
 <center>
 <img title="Cruise_Control_System" alt="Alt text" src="/images/Cruise_Control_System.jpg">
@@ -266,6 +288,7 @@ button:before{
 <br>
 <br>
 
+<a id="gpsimu"></a>
 <div id="bordering">
 <center>
 <img title="Sensor Fusion of GPS and IMU Data" alt="Alt text" src="/images/NUANCE.jpg">
@@ -295,9 +318,10 @@ button:before{
 <br>
 <br>
 
+<a id="fastlio"></a>
 <div id="bordering">
 <center>
-<img title="FAST-LIO Loop Closure Test On NUANCE" alt="Alt text" src="/images/LIO_SAM.png">
+<img title="FAST-LIO Loop Closure On NUANCE" alt="Alt text" src="/images/LIO_SAM.png">
 </center>
 
 <center>
@@ -325,6 +349,7 @@ button:before{
 <br>
 
 
+<a id="pincherx"></a>
 <div id="bordering">
 <center>
 <img title="Pick and Place Using PincherX100 Robot Manipulator" alt="Alt text" src="/images/PincherX100.png">
@@ -360,6 +385,7 @@ button:before{
 <br>
 <br>
 
+<a id="dairybike"></a>
 <div id="bordering">
 <center>
 <img title="Dairy Bike" alt="Alt text" src="/images/db.png">
@@ -396,6 +422,7 @@ button:before{
 <br>
 <br>
 
+<a id="walle"></a>
 <div id="bordering">
 <center>
 <img title="walle_sim_ros2" alt="Alt text" src="/images/walle_sim_ros2.png">
@@ -424,6 +451,7 @@ button:before{
 <br>
 <br>
 
+<a id="optidepth"></a>
 <div id="bordering">
 <center>
 <img title="OptiDepth" alt="Alt text" src="/images/OptiDepth.jpg">
@@ -457,6 +485,7 @@ button:before{
 <br>
 <br>
 
+<a id="obstacle"></a>
 <div id="bordering">
 <center>
 <img title="obstacle_avoidance" alt="Alt text" src="/images/obs_avd.png">
@@ -482,6 +511,7 @@ Implemented an obstacle avoidance algorithm on a differential drive robot and si
 <br>
 <br>
 
+<a id="rrt"></a>
 <div id="bordering">
 <center>
 <img title="RRT" alt="Alt text" src="/images/RRT.png">
@@ -507,6 +537,7 @@ Implemented the Rapidly Exploring Random Trees (RRT) Algorithm from scratch usin
 <br>
 <br>
 
+<a id="racer"></a>
 <div id="bordering">
 <center>
 <img title="street_racer" alt="Alt text" src="/images/race.png">
@@ -533,6 +564,7 @@ Made a gesture controlled 2D car racing game using phaser.js and OpenCV.
 <br>
 
 
+<a id="wallesim"></a>
 <div id="bordering">
 <center>
 <img title="Wall-E-Sim" alt="Alt text" src="/images/Wall-E-Sim.jpg">
@@ -559,6 +591,7 @@ Contributed to enhancing the existing simulations in this repository as well as 
 <br>
 
 
+<a id="pcb"></a>
 <div id="bordering">
 <center>
 <img title="lsa" alt="Alt text" src="/images/3D_view_PCB.png">

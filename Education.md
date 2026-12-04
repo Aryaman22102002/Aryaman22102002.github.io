@@ -37,8 +37,6 @@ permalink: /education/
 <b> GPA:</b> 3.96/4
 <br>
 <b> Relevant Courses:</b> Robotics Sensing and Navigation, Robot Mechanics and Control, Mobile Robotics, Control Systems Engineering, Autonomous Field Robotics, Reinforcement Learning, Master's Project, Master's Thesis
-<br>
-<a href="/courses/">Course descriptions and projects</a>
 </center>
 </div>
 
