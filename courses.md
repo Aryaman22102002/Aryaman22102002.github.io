@@ -102,7 +102,9 @@ Robot sensors, sensor drivers, calibration, sensor fusion and navigation.
 
 <div id="bordering">
 <div id="left">
-<b style="font-size:24px"> Master's Thesis </b>
+<b style="font-size:24px"> Master's Project and Master's Thesis </b>
+<br>
+Two-course sequence for the thesis research.
 <br>
 <a href="https://www.researchgate.net/publication/404704424_Agile_Flight_of_a_Morphing_Robot_using_Posture_Manipulation_and_Thrust_Vectoring" target="_blank">Agile Flight of a Morphing Robot using Posture Manipulation and Thrust Vectoring</a>, Silicon Synapse Lab, advised by Prof. Alireza Ramezani.
 </div>
@@ -126,6 +128,8 @@ Robot sensors, sensor drivers, calibration, sensor fusion and navigation.
   <li>Artificial Intelligence</li>
   <li>Data Structures and Algorithms</li>
   <li>Design and Analysis of Algorithms</li>
+  <li>C++ Programming</li>
+  <li>Python Programming</li>
 </ul>
 <br>
 <b>Final-year project:</b> <a href="https://github.com/KunalA18/OptiDepth" target="_blank">OptiDepth</a>, post-training quantization of mirror and glass segmentation models for real-time depth correction on the OAK-D.
