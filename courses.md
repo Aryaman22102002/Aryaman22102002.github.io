@@ -102,7 +102,7 @@ Robot sensors, sensor drivers, calibration, sensor fusion and navigation.
 
 <div id="bordering">
 <div id="left">
-<b style="font-size:24px"> Master's Project and Master's Thesis </b>
+<b style="font-size:24px"> Master's Project (EECE 7945) and Master's Thesis (EECE 7990) </b>
 <br>
 Two-course sequence for the thesis research.
 <br>
