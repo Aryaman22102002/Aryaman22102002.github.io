@@ -78,12 +78,12 @@ button:before{
 <div id="left">
 <b style="font-size:24px"> Jump to a project by topic </b>
 <ul>
-  <li><b>Optimal and Model-Based Control:</b> <a href="#go2">Whole-Body Control and RL for Quadruped Locomotion</a>, <a href="#cruise">Cruise Control System</a>, <a href="#dairybike">e-Yantra Dairy Bike (LQR, 3rd of 242 teams)</a>, <a href="#walle">Wall-e Simulation in ROS 2</a></li>
-  <li><b>Reinforcement Learning and Decision-Making:</b> <a href="#go2">Residual PPO for Push Recovery</a>, <a href="#pomdp">POMDP Navigation in MiniGrid</a></li>
-  <li><b>Localization, Mapping and State Estimation:</b> <a href="#bbs">Branch-and-Bound for 3D Global Localization</a>, <a href="#fastlio">FAST-LIO Loop Closure</a>, <a href="#gpsimu">Sensor Fusion of GPS and IMU Data</a></li>
-  <li><b>Perception and Calibration:</b> <a href="#camlidar">Camera-LiDAR Temporal Calibration</a>, <a href="#sfm">3D Reconstruction Using Structure-from-Motion</a>, <a href="#optidepth">OptiDepth</a></li>
-  <li><b>Manipulation:</b> <a href="#pincherx">Pick and Place Using PincherX100</a>, <a href="#dairybike">Dairy Bike 4-DOF Arm</a></li>
-  <li><b>Earlier Projects:</b> <a href="#obstacle">Obstacle Avoidance</a>, <a href="#rrt">RRT</a>, <a href="#racer">Street-Racer-2D</a>, <a href="#wallesim">Wall-E-Sim</a>, <a href="#pcb">PCB Design LSA</a></li>
+  <li style="margin-bottom:14px;"><b>Optimal and Model-Based Control:</b> <a href="#go2">Whole-Body Control and RL for Quadruped Locomotion</a>, <a href="#cruise">Cruise Control System</a>, <a href="#dairybike">e-Yantra Dairy Bike (LQR, 3rd of 242 teams)</a>, <a href="#walle">Wall-e Simulation in ROS 2</a></li>
+  <li style="margin-bottom:14px;"><b>Reinforcement Learning and Decision-Making:</b> <a href="#go2">Residual PPO for Push Recovery</a>, <a href="#pomdp">POMDP Navigation in MiniGrid</a></li>
+  <li style="margin-bottom:14px;"><b>Localization, Mapping and State Estimation:</b> <a href="#bbs">Branch-and-Bound for 3D Global Localization</a>, <a href="#fastlio">FAST-LIO Loop Closure</a>, <a href="#gpsimu">Sensor Fusion of GPS and IMU Data</a></li>
+  <li style="margin-bottom:14px;"><b>Perception and Calibration:</b> <a href="#camlidar">Camera-LiDAR Temporal Calibration</a>, <a href="#sfm">3D Reconstruction Using Structure-from-Motion</a>, <a href="#optidepth">OptiDepth</a></li>
+  <li style="margin-bottom:14px;"><b>Manipulation:</b> <a href="#pincherx">Pick and Place Using PincherX100</a>, <a href="#dairybike">Dairy Bike 4-DOF Arm</a></li>
+  <li style="margin-bottom:14px;"><b>Earlier Projects:</b> <a href="#obstacle">Obstacle Avoidance</a>, <a href="#rrt">RRT</a>, <a href="#racer">Street-Racer-2D</a>, <a href="#wallesim">Wall-E-Sim</a>, <a href="#pcb">PCB Design LSA</a></li>
 </ul>
 </div>
 </div>

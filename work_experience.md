@@ -27,6 +27,11 @@ permalink: /work_experience/
 <div id ="bordering">
 <br>
 <center>
+<img title="Institute for Experiential Robotics" alt="Institute for Experiential Robotics" src="/images/ier.jpg" style="height:300px; width:300px;">
+</center>
+<br>
+<br>
+<center>
 <b style="font-size:30px"> Robotics Research Assistant at the Institute for Experiential Robotics, Northeastern University, Boston, MA </b>
 </center>
 <br>
